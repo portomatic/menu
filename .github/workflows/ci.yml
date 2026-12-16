@@ -76,7 +76,7 @@ jobs:
         run: cd example/android && ./gradlew clean assembleDebug
   spm:
     name: SwiftPM package
-    runs-on: macos-latest
+    runs-on: macarm-macos-26-parity
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
@@ -94,7 +94,7 @@ jobs:
       - name: Check SwiftPM package
         run: node scripts/check-spm.mjs
   ios:
-    runs-on: macos-latest
+    runs-on: macarm-macos-26-parity
     strategy:
       matrix:
         node-version: [22]
